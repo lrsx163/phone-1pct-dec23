@@ -8,8 +8,8 @@
 battery, written for the make.fun bounty "Phone at 1%: The Funniest Excuse".
 The phone stops begging and starts bargaining: it is holding every
 two-factor code its owner owns hostage, and at 1% it has nothing left to
-lose. `main.py` writes that single line (at most 140 characters) to
-`/output/entry.txt`.
+lose. `main.py` writes that single line (105 of at most 140 characters) to
+`/output/entry.txt`, readable by every user (mode 0644).
 
 ## Run it
 
